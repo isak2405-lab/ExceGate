@@ -1,0 +1,6 @@
+{
+  "name": "ExceGate",
+  "description": "Professional high-speed currency and commodity exchange tracking dashboard with real-time market sentiment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
